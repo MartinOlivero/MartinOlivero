@@ -1,31 +1,18 @@
-<img src="./banner.svg" alt="Martín Olivero — consultor de IA" width="100%">
-
-Ayudo a empresas y negocios a meter la IA en el trabajo de todos los días: agentes, automatizaciones y software a medida.
-Vengo de más de 20 años en IT y seguridad informática; hoy eso es lo que hace que lo que construyo sea seguro desde el primer día.
-
-Y lo que aprendo en el camino lo libero acá, como **plugins para [Claude Code](https://claude.com/claude-code)**.
-
-## Open source
-
-| Proyecto | Qué hace |
-|---|---|
-| [**saas-builder**](https://github.com/MartinOlivero/saas-builder) ⭐ | 22 skills para construir un SaaS completo y seguro con tu agente: auth, pagos, RLS, deploy, con notas de campo de apps en producción. |
-| [**proof-first**](https://github.com/MartinOlivero/proof-first) | No le creas al agente cuando dice "listo": exige una prueba observable desde afuera, en una escala de 0 a 6. |
-| [**saas-legal-docs**](https://github.com/MartinOlivero/saas-legal-docs) | Escribe y audita términos y privacidad leyendo el código real. Argentina · UE · EE.UU. · Brasil · Reino Unido. |
-| [**landing-moment**](https://github.com/MartinOlivero/landing-moment) | Landings que no parecen plantilla: un momento propio, un piso de oficio y un detector de clichés. |
-| [**faceless-agent**](https://github.com/MartinOlivero/faceless-agent) | De un guion y tu voz grabada a un documental cinematográfico y su short vertical. |
-| [**command-center**](https://github.com/MartinOlivero/command-center) | Panel de métricas de Instagram, Facebook, YouTube y TikTok que corre en tu máquina. Sin dependencias. |
-| [**iamautom-whatsapp**](https://github.com/MartinOlivero/iamautom-whatsapp) | Tu bot de WhatsApp con IA, gratis, publicado en Cloudflare y guiado por Claude Code. |
-| [**tapemaster**](https://github.com/MartinOlivero/tapemaster) | Masterizado de audio nivel podcast, local y gratis: denoise neuronal + EQ + −14 LUFS. |
-
-## Con qué trabajo
-
-`Claude Code` · `TypeScript` · `Python` · `Next.js` · `Postgres / Supabase` · `n8n` · `WhatsApp Business API` · `Vercel` · `Remotion`
-
-## Dónde encontrarme
-
-[![YouTube](https://img.shields.io/badge/YouTube-@tincho.olivero-C87F4A?style=flat-square&logo=youtube&logoColor=white&labelColor=0A0908)](https://www.youtube.com/@tincho.olivero)
-[![Web](https://img.shields.io/badge/web-iamautom.com-7295B8?style=flat-square&labelColor=0A0908)](https://iamautom.com)
-[![Comunidad](https://img.shields.io/badge/comunidad-gratis_en_WhatsApp-16A34A?style=flat-square&logo=whatsapp&logoColor=white&labelColor=0A0908)](https://chat.whatsapp.com/I37ZO1n1s5fCGt1vy7o87u)
-
-<sub>🇬🇧 AI consultant from Buenos Aires. I build agents and automations for businesses, and publish what I learn as open-source Claude Code plugins.</sub>
+<!-- Este archivo lo genera generar.py todos los días. Los cambios se hacen ahí, no acá. -->
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/header-dark.svg"><source media="(prefers-color-scheme: light)" srcset="cards/header-light.svg"><img src="cards/header-dark.svg" alt="Martín Olivero: consultor de IA. Construyo agentes y automatizaciones que trabajan solos." width="100%"></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/about-dark.svg"><source media="(prefers-color-scheme: light)" srcset="cards/about-light.svg"><img src="cards/about-dark.svg" alt="Construyo, enseño y libero" width="100%"></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/stats-dark.svg"><source media="(prefers-color-scheme: light)" srcset="cards/stats-light.svg"><img src="cards/stats-dark.svg" alt="Números del último año" width="100%"></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/stack-dark.svg"><source media="(prefers-color-scheme: light)" srcset="cards/stack-light.svg"><img src="cards/stack-dark.svg" alt="Con qué trabajo: Claude Code, TypeScript, Python, Next.js, Postgres, Supabase, n8n, WhatsApp Business API, Vercel, Cloudflare, Remotion, Docker" width="100%"></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/open-dark.svg"><source media="(prefers-color-scheme: light)" srcset="cards/open-light.svg"><img src="cards/open-dark.svg" alt="Plugins para Claude Code" width="100%"></picture></p>
+<p><a href="https://github.com/MartinOlivero/saas-builder"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/plugin-1-dark.svg"><source media="(prefers-color-scheme: light)" srcset="cards/plugin-1-light.svg"><img src="cards/plugin-1-dark.svg" alt="saas-builder: 22 skills para construir un SaaS completo y seguro con tu agente: auth, pagos, RLS y deploy, con notas de apps reales en producción." width="49%"></picture></a>
+<a href="https://github.com/MartinOlivero/proof-first"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/plugin-2-dark.svg"><source media="(prefers-color-scheme: light)" srcset="cards/plugin-2-light.svg"><img src="cards/plugin-2-dark.svg" alt="proof-first: No le creas al agente cuando dice &quot;listo&quot;. Exige una prueba observable desde afuera, en una escala de 0 a 6." width="49%"></picture></a></p>
+<p><a href="https://github.com/MartinOlivero/saas-legal-docs"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/plugin-3-dark.svg"><source media="(prefers-color-scheme: light)" srcset="cards/plugin-3-light.svg"><img src="cards/plugin-3-dark.svg" alt="saas-legal-docs: Escribe y audita términos y privacidad leyendo el código real. Argentina, UE, EE.UU., Brasil y Reino Unido." width="49%"></picture></a>
+<a href="https://github.com/MartinOlivero/landing-moment"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/plugin-4-dark.svg"><source media="(prefers-color-scheme: light)" srcset="cards/plugin-4-light.svg"><img src="cards/plugin-4-dark.svg" alt="landing-moment: Landings que no parecen plantilla: un momento propio, un piso de oficio y un detector de clichés." width="49%"></picture></a></p>
+<p><a href="https://github.com/MartinOlivero/faceless-agent"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/plugin-5-dark.svg"><source media="(prefers-color-scheme: light)" srcset="cards/plugin-5-light.svg"><img src="cards/plugin-5-dark.svg" alt="faceless-agent: De un guion y tu voz grabada a un documental cinematográfico y su short vertical." width="49%"></picture></a>
+<a href="https://github.com/MartinOlivero/command-center"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/plugin-6-dark.svg"><source media="(prefers-color-scheme: light)" srcset="cards/plugin-6-light.svg"><img src="cards/plugin-6-dark.svg" alt="command-center: Panel de métricas de Instagram, Facebook, YouTube y TikTok que corre en tu máquina." width="49%"></picture></a></p>
+<p><a href="https://github.com/MartinOlivero/iamautom-whatsapp"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/plugin-7-dark.svg"><source media="(prefers-color-scheme: light)" srcset="cards/plugin-7-light.svg"><img src="cards/plugin-7-dark.svg" alt="iamautom-whatsapp: Tu bot de WhatsApp con IA, gratis, publicado en Cloudflare y guiado por Claude Code." width="49%"></picture></a>
+<a href="https://github.com/MartinOlivero/tapemaster"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/plugin-8-dark.svg"><source media="(prefers-color-scheme: light)" srcset="cards/plugin-8-light.svg"><img src="cards/plugin-8-dark.svg" alt="tapemaster: Masterizado de audio nivel podcast, local y gratis: denoise neuronal, EQ y -14 LUFS." width="49%"></picture></a></p>
+<p><a href="https://www.youtube.com/@tincho.olivero"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/link-youtube-dark.svg"><source media="(prefers-color-scheme: light)" srcset="cards/link-youtube-light.svg"><img src="cards/link-youtube-dark.svg" alt="youtube: @tincho.olivero" width="32%"></picture></a>
+<a href="https://iamautom.com"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/link-web-dark.svg"><source media="(prefers-color-scheme: light)" srcset="cards/link-web-light.svg"><img src="cards/link-web-dark.svg" alt="web: iamautom.com" width="32%"></picture></a>
+<a href="https://chat.whatsapp.com/I37ZO1n1s5fCGt1vy7o87u"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/link-comunidad-dark.svg"><source media="(prefers-color-scheme: light)" srcset="cards/link-comunidad-light.svg"><img src="cards/link-comunidad-dark.svg" alt="comunidad gratis: WhatsApp" width="32%"></picture></a></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/footer-dark.svg"><source media="(prefers-color-scheme: light)" srcset="cards/footer-light.svg"><img src="cards/footer-dark.svg" alt="Este perfil se genera solo" width="100%"></picture></p>

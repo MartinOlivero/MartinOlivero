@@ -1,0 +1,2 @@
+Gloock, Hanken Grotesk y JetBrains Mono: SIL Open Font License 1.1 (Google Fonts).
+Se incrustan recortadas dentro de cada tarjeta SVG.
